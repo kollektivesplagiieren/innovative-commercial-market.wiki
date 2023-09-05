@@ -1,3 +1,4 @@
 # Documentation
 
-* `npm` registry with public packages: https://www.npmjs.com
+* `npm` registry: https://www.npmjs.com
+* `Express`-based packages for authentificatoin: https://www.passportjs.org/packages/
