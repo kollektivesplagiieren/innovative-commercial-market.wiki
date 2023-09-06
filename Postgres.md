@@ -2,7 +2,7 @@
 
 # Setup
 
-In order to use `uuid_generate_v4()` for generating IDs, run `create extension if not exists "uuid-ossp"`.
+In order to use `uuid_generate_v4()` for generating IDs, run `create extension if not exists "uuid-ossp"` in `psql`.
 
 # References
 
