@@ -3,7 +3,7 @@
 * [Home][home]
 
 ***
-* [Prerequisites][prerequisites]
+* Prerequisites
   * [Postgres][postgres]
 
 [home]: https://github.com/Kollektives-Plagiieren/innovative-commercial-market/wiki
