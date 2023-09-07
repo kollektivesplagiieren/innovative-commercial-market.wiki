@@ -1,0 +1,1 @@
+The directory `config/env/` is added to `.gitignore` as it contains sensitive data which should not be published. Therefore, it is necessary to create such a directory on your local file system along with a file named `development.js`. Ask other members in order to retrieve the necessary variables for the project.
