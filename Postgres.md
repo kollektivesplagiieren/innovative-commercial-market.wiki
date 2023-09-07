@@ -18,9 +18,11 @@ to connect to PostgreSQL. The default user is `postgres`. If you encounter probl
 ALTER USER postgres PASSWORD 'newpassword';
 ```
 
-In our `users` table, we use the module `uuid-ossp`. The `uuid-ossp` module provides functions to generate universally unique identifiers (UUIDs) using one of several standard algorithms. There are also functions to produce certain special UUID constants. In order to use `uuid_generate_v4()` for generating IDs, run ```psql
+In our `users` table, we use the module `uuid-ossp`. The `uuid-ossp` module provides functions to generate universally unique identifiers (UUIDs) using one of several standard algorithms. There are also functions to produce certain special UUID constants. In order to use `uuid_generate_v4()` for generating IDs, run 
+```psql
 create extension if not exists "uuid-ossp"
-``` in `psql`.
+```
+in `psql`.
 
 # References
 
