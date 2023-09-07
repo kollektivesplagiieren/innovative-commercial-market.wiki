@@ -12,7 +12,9 @@ Run
 psql
 ```
 
-to connect to PostgreSQL. The default user is `postgres`. If you encounter problems with your password, you may reset the password for the user `postgres`:
+to connect to PostgreSQL. The default user is `postgres`. On Windows machines, run the pre-installed `psql` console and enter the password you have chosen during the installation of Postgres.
+
+If you encounter problems with your password, you may reset the password for the user `postgres`:
 
 ```psql
 ALTER USER postgres PASSWORD 'newpassword';
