@@ -1,3 +1,7 @@
+# Strategies
+
+## PassportJS with JWT
+
 Now here is how everything is going to work:
 
 * When the user logs in, the backend creates a signed token and returns it in response
