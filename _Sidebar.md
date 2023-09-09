@@ -8,7 +8,7 @@
 
 ***
 * Features
-  * [Authentification][authentification]
+  * [Authentication][authentication]
 
 ***
 * [References][references]
@@ -18,6 +18,6 @@
 [prerequisites]: https://github.com/Kollektives-Plagiieren/innovative-commercial-market/wiki/Prerequisites
 [postgres]: https://github.com/Kollektives-Plagiieren/innovative-commercial-market/wiki/Postgres
 
-[authentification]: https://github.com/Kollektives-Plagiieren/innovative-commercial-market/wiki/Authentification
+[authentication]: https://github.com/Kollektives-Plagiieren/innovative-commercial-market/wiki/Authentification
 
 [references]: https://github.com/Kollektives-Plagiieren/innovative-commercial-market/wiki/References
