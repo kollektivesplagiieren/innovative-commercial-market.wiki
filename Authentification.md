@@ -1,6 +1,6 @@
 # Theory
 
-## Token-based vs. session-based authentification
+## Token-based vs. session-based authentication
 
 **Token-based authentication**
 
@@ -22,5 +22,5 @@ Now here is how everything is going to work:
 
 # References
 
-* Token-based and session-based authentification: https://www.geeksforgeeks.org/session-vs-token-based-authentication/, https://stackoverflow.com/questions/40200413/sessions-vs-token-based-authentication
+* Token-based and session-based authentication: https://www.geeksforgeeks.org/session-vs-token-based-authentication/, https://stackoverflow.com/questions/40200413/sessions-vs-token-based-authentication
 * PassportJS with JWT: https://medium.com/front-end-weekly/learn-using-jwt-with-passport-authentication-9761539c4314
