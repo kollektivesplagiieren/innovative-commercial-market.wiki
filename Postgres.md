@@ -1,3 +1,4 @@
+
 # Setup
 
 On Linux and macOS, the PostgreSQL server is often configured to use system user authentication, meaning that the system user `postgres` is associated with the PostgreSQL user `postgres`. You can switch to the `postgres` system user to access the database as follows:
