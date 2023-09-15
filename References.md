@@ -11,4 +11,4 @@
 # Media
 
 * Icons: https://ionic.io/ionicons
-* Images: pixabay.com
+* Images: https://pixabay.com
