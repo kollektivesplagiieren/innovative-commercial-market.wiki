@@ -7,3 +7,8 @@
 # Tutorials
 
 * How to log out: https://medium.com/devgorilla/how-to-log-out-when-using-jwt-a8c7823e8a6
+
+# Media
+
+* Icons: https://ionic.io/ionicons
+* Images: pixabay.com
