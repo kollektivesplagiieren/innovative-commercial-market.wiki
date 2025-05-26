@@ -18,7 +18,7 @@
 [home]: https://github.com/Kollektives-Plagiieren/innovative-commercial-market/wiki
 
 [prerequisites]: https://github.com/Kollektives-Plagiieren/innovative-commercial-market/wiki/Prerequisites
-[nodejs]: https://github.com/Kollektives-Plagiieren/innovative-commercial-market/nodejs
+[nodejs]: https://github.com/Kollektives-Plagiieren/innovative-commercial-market/wiki/Getting-started-with-Node.js
 [postgres]: https://github.com/Kollektives-Plagiieren/innovative-commercial-market/wiki/Postgres
 
 [authentication]: https://github.com/Kollektives-Plagiieren/innovative-commercial-market/wiki/Authentication
