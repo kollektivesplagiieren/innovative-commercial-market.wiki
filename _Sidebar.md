@@ -7,7 +7,7 @@
   * [Getting started with Node.js][nodejs]
   * [Building an Express Web Application][express]
   * [Introduction to MongoDB][mongodb]
-  * [Postgres][postgres]
+  * [Introduction to Postgres][postgres]
 
 ***
 * Features
