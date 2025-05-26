@@ -1,0 +1,2 @@
+For further reading:
+MEAN Web Development - Master real-time MEAN web application development and learn how to construct a MEAN application using a combination of MongoDB, Express, AngularJS, and Node.js by Amos Q. Haviv, Packt Publishing, 2014.
